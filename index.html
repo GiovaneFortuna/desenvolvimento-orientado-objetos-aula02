@@ -1,0 +1,71 @@
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Logo</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="">Contato</a></li>
+          <li><a href="">Sobre</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="carrousel">
+        <img
+          id="carrousel-img"
+          src="https://fastly.picsum.photos/id/991/1200/800.jpg?hmac=QqTDcmXALzozseFSjJSWKJCAW5XEtIxaqraFdrVtepA"
+          alt=""
+        />
+        <div id="seletores-carrousel">
+          <button onclick="next()">Anterior</button>
+          <button onclick="previus()">Proximo</button>
+        </div>
+      </section>
+
+      <section>
+        <table>
+          <tr>
+            <th>Nome</th>
+            <th>Email</th>
+          </tr>
+          <tr>
+            <td>Giovane</td>
+            <td>giovane@gmail.com</td>
+          </tr>
+          <tr>
+            <td>Thor</td>
+            <td>thor@gmail.com</td>
+          </tr>
+          <tr>
+            <td>macaco</td>
+            <td>macaco@gmail.com</td>
+          </tr>
+        </table>
+      </section>
+
+      <section style="margin-top: 80px; margin-bottom: 80px">
+        <form name="cadastro">
+          <input type="text" name="cep" id="cepP" placeholder="Digite o cep" />
+          <button type="submit" onclick="handleForms(event)">Cadastrar</button>
+        </form>
+        <p id="cep"></p>
+        <p id="logradouro"></p>
+        <p id="bairro"></p>
+        <p id="localidade"></p>
+        <p id="estado"></p>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
